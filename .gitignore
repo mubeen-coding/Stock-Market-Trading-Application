@@ -1,0 +1,29 @@
+# Compiled object files and executables
+*.o
+*.obj
+*.exe
+*.out
+*.app
+
+# Windows build artifacts
+*.pdb
+*.ilk
+*.tlog
+Debug/
+Release/
+x64/
+
+# Build directories
+build/
+bin/
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.user
+*.sln.docstates
+
+# Operating system files
+.DS_Store
+Thumbs.db
